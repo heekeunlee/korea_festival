@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-11-30T03:55:46.875Z",
+  "updatedAt": "2026-12-01T11:27:55.095Z",
   "source": "TourAPI (한국관광공사) / data.go.kr + 수동 보강",
-  "count": 887,
+  "count": 891,
   "festivals": [
     {
       "id": "3481597",
@@ -5220,22 +5220,6 @@
       "source": "tourapi"
     },
     {
-      "id": "4076709",
-      "title": "문구전 2026 여름",
-      "sido": "서울",
-      "sigungu": "서초구",
-      "addr": "서울특별시 서초구 강남대로 27 (양재동)",
-      "startDate": "2026-07-04",
-      "endDate": "2026-07-05",
-      "lat": 37.4682787075,
-      "lng": 127.0391364334,
-      "image": "https://tong.visitkorea.or.kr/cms/resource/26/4076726_image2_1.png",
-      "thumb": "https://tong.visitkorea.or.kr/cms/resource/26/4076726_image3_1.png",
-      "tel": "02-6010-9536",
-      "link": null,
-      "source": "tourapi"
-    },
-    {
       "id": "3499540",
       "title": "양평수박축제",
       "sido": "경기",
@@ -5552,22 +5536,6 @@
       "image": "https://tong.visitkorea.or.kr/cms/resource/66/4079966_image2_1.jpg",
       "thumb": "https://tong.visitkorea.or.kr/cms/resource/66/4079966_image3_1.jpg",
       "tel": "053-668-4267",
-      "link": null,
-      "source": "tourapi"
-    },
-    {
-      "id": "3352452",
-      "title": "코믹월드 SUMMER 2026",
-      "sido": "경기",
-      "sigungu": "고양시",
-      "addr": "경기도 고양시 일산서구 킨텍스로 217-60 (대화동)",
-      "startDate": "2026-07-18",
-      "endDate": "2026-07-19",
-      "lat": 37.6689334781,
-      "lng": 126.7458028497,
-      "image": "https://tong.visitkorea.or.kr/cms/resource/38/4076738_image2_1.png",
-      "thumb": "https://tong.visitkorea.or.kr/cms/resource/38/4076738_image3_1.png",
-      "tel": "02-6010-9536",
       "link": null,
       "source": "tourapi"
     },
@@ -13764,6 +13732,22 @@
       "source": "tourapi"
     },
     {
+      "id": "2828029",
+      "title": "제9회 전주가족영화제",
+      "sido": "전북",
+      "sigungu": "전주시",
+      "addr": "전북특별자치도 전주시 완산구 전주객사3길 74-25 (고사동)",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-05",
+      "lat": 35.8210538273,
+      "lng": 127.1422469345,
+      "image": "https://tong.visitkorea.or.kr/cms/resource/79/4180879_image2_1.jpg",
+      "thumb": "https://tong.visitkorea.or.kr/cms/resource/79/4180879_image3_1.jpg",
+      "tel": "062-253-4045",
+      "link": null,
+      "source": "tourapi"
+    },
+    {
       "id": "4108260",
       "title": "2026 HUG RUN 허그런",
       "sido": "서울",
@@ -13940,6 +13924,22 @@
       "source": "tourapi"
     },
     {
+      "id": "3352452",
+      "title": "코믹월드 WINTER 2026",
+      "sido": "경기",
+      "sigungu": "고양시",
+      "addr": "경기도 고양시 일산서구 킨텍스로 217-60 (대화동)",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-13",
+      "lat": 37.6689334781,
+      "lng": 126.7458028497,
+      "image": "https://tong.visitkorea.or.kr/cms/resource/15/4180715_image2_1.jpg",
+      "thumb": "https://tong.visitkorea.or.kr/cms/resource/15/4180715_image3_1.jpg",
+      "tel": "02-6010-9536",
+      "link": null,
+      "source": "tourapi"
+    },
+    {
       "id": "4115260",
       "title": "쿼드, 연극의 질문들：〈서안화차〉",
       "sido": "서울",
@@ -13984,6 +13984,38 @@
       "image": "https://tong.visitkorea.or.kr/cms/resource/51/4159151_image2_1.jpg",
       "thumb": "https://tong.visitkorea.or.kr/cms/resource/51/4159151_image3_1.jpg",
       "tel": "061-320-2247",
+      "link": null,
+      "source": "tourapi"
+    },
+    {
+      "id": "4181749",
+      "title": "횡성 트윙클 크리스마스가든 축제",
+      "sido": "강원",
+      "sigungu": "횡성군",
+      "addr": "강원특별자치도 횡성군 횡성읍 문예로 75 횡성문화체육공원 일원 (부대행사장: 횡성 3·1공원)",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-27",
+      "lat": 37.4886360325,
+      "lng": 127.9752016946,
+      "image": "https://tong.visitkorea.or.kr/cms/resource/50/4181750_image2_1.jpg",
+      "thumb": "https://tong.visitkorea.or.kr/cms/resource/50/4181750_image3_1.jpg",
+      "tel": "033-808-8007033-808-8009",
+      "link": null,
+      "source": "tourapi"
+    },
+    {
+      "id": "4076709",
+      "title": "문구전 2026 겨울",
+      "sido": "경기",
+      "sigungu": "고양시",
+      "addr": "경기도 고양시 일산서구 킨텍스로 217-59 (대화동)",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-20",
+      "lat": 37.664695447,
+      "lng": 126.7420641818,
+      "image": "https://tong.visitkorea.or.kr/cms/resource/57/4180757_image2_1.jpg",
+      "thumb": "https://tong.visitkorea.or.kr/cms/resource/57/4180757_image3_1.jpg",
+      "tel": "02-6010-9536",
       "link": null,
       "source": "tourapi"
     },
@@ -14064,6 +14096,22 @@
       "image": "https://tong.visitkorea.or.kr/cms/resource/21/3580521_image2_1.jpg",
       "thumb": "https://tong.visitkorea.or.kr/cms/resource/21/3580521_image3_1.jpg",
       "tel": "031-536-9917",
+      "link": null,
+      "source": "tourapi"
+    },
+    {
+      "id": "141375",
+      "title": "간절곶 해맞이",
+      "sido": "울산",
+      "sigungu": "울주군",
+      "addr": "울산광역시 울주군 서생면 대송리 간절곶",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-01",
+      "lat": 35.359132,
+      "lng": 129.36189,
+      "image": "https://tong.visitkorea.or.kr/cms/resource/59/4180859_image2_1.jpg",
+      "thumb": "https://tong.visitkorea.or.kr/cms/resource/59/4180859_image3_1.jpg",
+      "tel": "052-980-2236",
       "link": null,
       "source": "tourapi"
     },
@@ -14160,6 +14208,22 @@
       "image": "https://tong.visitkorea.or.kr/cms/resource/18/4016918_image2_1.jpg",
       "thumb": "https://tong.visitkorea.or.kr/cms/resource/18/4016918_image3_1.jpg",
       "tel": "033-455-7072",
+      "link": null,
+      "source": "tourapi"
+    },
+    {
+      "id": "2531702",
+      "title": "겨울공주 군밤축제",
+      "sido": "충남",
+      "sigungu": "공주시",
+      "addr": "충청남도 공주시 금벽로 368 (신관동) 공주금강신관공원 및 미르섬",
+      "startDate": "2027-01-20",
+      "endDate": "2027-01-24",
+      "lat": 36.4702455198,
+      "lng": 127.1275388557,
+      "image": "https://tong.visitkorea.or.kr/cms/resource/77/4180577_image2_1.jpg",
+      "thumb": "https://tong.visitkorea.or.kr/cms/resource/77/4180577_image3_1.jpg",
+      "tel": "041-840-8401",
       "link": null,
       "source": "tourapi"
     },
