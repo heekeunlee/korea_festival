@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-01T11:27:55.095Z",
+  "updatedAt": "2026-12-02T17:59:04.888Z",
   "source": "TourAPI (한국관광공사) / data.go.kr + 수동 보강",
-  "count": 891,
+  "count": 893,
   "festivals": [
     {
       "id": "3481597",
@@ -32,22 +32,6 @@
       "image": "https://tong.visitkorea.or.kr/cms/resource/89/4024089_image2_1.jpg",
       "thumb": "https://tong.visitkorea.or.kr/cms/resource/89/4024089_image3_1.jpg",
       "tel": "070-8810-2420",
-      "link": null,
-      "source": "tourapi"
-    },
-    {
-      "id": "2930662",
-      "title": "부안 설(雪)숭어 축제",
-      "sido": "전북",
-      "sigungu": "부안군",
-      "addr": "전북특별자치도 부안군 부안읍 서외리 55-3 부안상설시장 야외주차장",
-      "startDate": "2025-12-05",
-      "endDate": "2025-12-06",
-      "lat": 35.727202,
-      "lng": 126.731234,
-      "image": "https://tong.visitkorea.or.kr/cms/resource/47/3575947_image2_1.jpg",
-      "thumb": "https://tong.visitkorea.or.kr/cms/resource/47/3575947_image3_1.jpg",
-      "tel": null,
       "link": null,
       "source": "tourapi"
     },
@@ -13716,6 +13700,22 @@
       "source": "tourapi"
     },
     {
+      "id": "3576410",
+      "title": "광복로 겨울빛 트리축제",
+      "sido": "부산",
+      "sigungu": "중구",
+      "addr": "부산광역시 중구 광복로 72-1 (광복동2가) 부산 광복로, 광복중앙로 일원",
+      "startDate": "2026-12-04",
+      "endDate": "2027-01-31",
+      "lat": 35.0985979131,
+      "lng": 129.0327114585,
+      "image": "https://tong.visitkorea.or.kr/cms/resource/83/4182583_image2_1.JPG",
+      "thumb": "https://tong.visitkorea.or.kr/cms/resource/83/4182583_image3_1.JPG",
+      "tel": "051-600-4085",
+      "link": null,
+      "source": "tourapi"
+    },
+    {
       "id": "3522322",
       "title": "오슬로우 빈티지 크리스마스 마켓",
       "sido": "인천",
@@ -13776,22 +13776,6 @@
       "image": "https://tong.visitkorea.or.kr/cms/resource/92/4144192_image2_1.jpg",
       "thumb": "https://tong.visitkorea.or.kr/cms/resource/92/4144192_image3_1.jpg",
       "tel": "02-2138-0094",
-      "link": null,
-      "source": "tourapi"
-    },
-    {
-      "id": "4088149",
-      "title": "발코니 뮤직쇼 앤 스트릿 페스타",
-      "sido": "부산",
-      "sigungu": "중구",
-      "addr": "부산광역시 중구 광복로 72-1 (광복동2가) 광복로 일원",
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-05",
-      "lat": 35.0985979131,
-      "lng": 129.0327114585,
-      "image": "https://tong.visitkorea.or.kr/cms/resource/37/4166437_image2_1.jpg",
-      "thumb": "https://tong.visitkorea.or.kr/cms/resource/37/4166437_image3_1.jpg",
-      "tel": "051-780-4151",
       "link": null,
       "source": "tourapi"
     },
@@ -13892,6 +13876,22 @@
       "source": "tourapi"
     },
     {
+      "id": "2930662",
+      "title": "부안 설(雪)숭어축제",
+      "sido": "전북",
+      "sigungu": "부안군",
+      "addr": "전북특별자치도 부안군 부안읍 서외리 55-3 부안상설시장 야외주차장",
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-12",
+      "lat": 35.727202,
+      "lng": 126.731234,
+      "image": "https://tong.visitkorea.or.kr/cms/resource/01/4181801_image2_1.jpg",
+      "thumb": "https://tong.visitkorea.or.kr/cms/resource/01/4181801_image3_1.jpg",
+      "tel": "010-4679-3810",
+      "link": null,
+      "source": "tourapi"
+    },
+    {
       "id": "1095732",
       "title": "서울빛초롱축제",
       "sido": "서울",
@@ -13920,6 +13920,38 @@
       "image": "https://tong.visitkorea.or.kr/cms/resource/70/4152170_image2_1.jpg",
       "thumb": "https://tong.visitkorea.or.kr/cms/resource/70/4152170_image3_1.jpg",
       "tel": "02-904-1159",
+      "link": null,
+      "source": "tourapi"
+    },
+    {
+      "id": "4181939",
+      "title": "춤춤5：Together",
+      "sido": "서울",
+      "sigungu": "중구",
+      "addr": "서울특별시 중구 퇴계로34길 28 (필동2가)",
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-12",
+      "lat": 37.55954227,
+      "lng": 126.9947387353,
+      "image": "https://tong.visitkorea.or.kr/cms/resource/40/4181940_image2_1.jpg",
+      "thumb": "https://tong.visitkorea.or.kr/cms/resource/40/4181940_image3_1.jpg",
+      "tel": "02-6406-6009",
+      "link": null,
+      "source": "tourapi"
+    },
+    {
+      "id": "4088149",
+      "title": "발코니 뮤직쇼 앤 스트릿 페스타",
+      "sido": "부산",
+      "sigungu": "중구",
+      "addr": "부산광역시 중구 광복로 72-1 (광복동2가) 광복로 일원",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-12",
+      "lat": 35.0985979131,
+      "lng": 129.0327114585,
+      "image": "https://tong.visitkorea.or.kr/cms/resource/37/4166437_image2_1.jpg",
+      "thumb": "https://tong.visitkorea.or.kr/cms/resource/37/4166437_image3_1.jpg",
+      "tel": "051-780-4151",
       "link": null,
       "source": "tourapi"
     },
