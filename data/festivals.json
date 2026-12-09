@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T07:59:50.351Z",
+  "updatedAt": "2026-12-09T07:26:56.394Z",
   "source": "TourAPI (한국관광공사) / data.go.kr + 수동 보강",
   "count": 895,
   "festivals": [
@@ -1995,8 +1995,8 @@
       "addr": "경기도 수원시 영통구 도청로 지하36 (이의동) 지하",
       "startDate": "2026-04-18",
       "endDate": "2026-12-15",
-      "lat": 37.2879129895568,
-      "lng": 127.054491044714,
+      "lat": 37.2879129896,
+      "lng": 127.0544910447,
       "image": "https://tong.visitkorea.or.kr/cms/resource/21/4058721_image2_1.png",
       "thumb": "https://tong.visitkorea.or.kr/cms/resource/21/4058721_image3_1.png",
       "tel": "031-259-4724",
