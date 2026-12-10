@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-09T07:26:56.394Z",
+  "updatedAt": "2026-12-10T11:01:29.146Z",
   "source": "TourAPI (한국관광공사) / data.go.kr + 수동 보강",
-  "count": 895,
+  "count": 897,
   "festivals": [
     {
       "id": "3481597",
@@ -13764,6 +13764,22 @@
       "source": "tourapi"
     },
     {
+      "id": "1139979",
+      "title": "논산양촌곶감축제",
+      "sido": "충남",
+      "sigungu": "논산시",
+      "addr": "충청남도 논산시 양촌면 양촌리 454 양촌면 양촌리 체육공원",
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-13",
+      "lat": 36.1292554317,
+      "lng": 127.2473630035,
+      "image": "https://tong.visitkorea.or.kr/cms/resource/26/4167626_image2_1.JPG",
+      "thumb": "https://tong.visitkorea.or.kr/cms/resource/26/4167626_image3_1.JPG",
+      "tel": "041-730-2982, 2952, 2928",
+      "link": null,
+      "source": "tourapi"
+    },
+    {
       "id": "3073454",
       "title": "서울라이트 광화문",
       "sido": "서울",
@@ -13776,6 +13792,22 @@
       "image": "https://tong.visitkorea.or.kr/cms/resource/53/4187853_image2_1.png",
       "thumb": "https://tong.visitkorea.or.kr/cms/resource/53/4187853_image3_1.png",
       "tel": "02-2133-1936",
+      "link": null,
+      "source": "tourapi"
+    },
+    {
+      "id": "1095732",
+      "title": "서울빛초롱축제",
+      "sido": "서울",
+      "sigungu": "중구",
+      "addr": "서울특별시 중구 태평로1가 1 청계천(청계광장 ~ 삼일교)",
+      "startDate": "2026-12-11",
+      "endDate": "2027-01-31",
+      "lat": 37.569204,
+      "lng": 126.977633,
+      "image": "https://tong.visitkorea.or.kr/cms/resource/35/4147235_image2_1.jpg",
+      "thumb": "https://tong.visitkorea.or.kr/cms/resource/35/4147235_image3_1.jpg",
+      "tel": "02-3788-8168",
       "link": null,
       "source": "tourapi"
     },
@@ -14200,13 +14232,13 @@
       "title": "평창송어축제",
       "sido": "강원",
       "sigungu": "평창군",
-      "addr": "강원특별자치도 평창군 진부면 경강로 3562",
+      "addr": "강원특별자치도 평창군 진부면 경강로 3562 진부면 오대천 평창송어축제장",
       "startDate": "2027-01-01",
       "endDate": "2027-01-31",
       "lat": 37.633179513,
       "lng": 128.5569912325,
-      "image": "https://tong.visitkorea.or.kr/cms/resource/81/4002581_image2_1.jpg",
-      "thumb": "https://tong.visitkorea.or.kr/cms/resource/81/4002581_image3_1.jpg",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/08/4234408_image2_1.JPG",
+      "thumb": "https://tong.visitkorea.or.kr/cms/resource/08/4234408_image3_1.JPG",
       "tel": "033-336-4000",
       "link": null,
       "source": "tourapi"
