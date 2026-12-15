@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-14T10:26:51.824Z",
+  "updatedAt": "2026-12-15T16:23:15.236Z",
   "source": "TourAPI (한국관광공사) / data.go.kr + 수동 보강",
-  "count": 893,
+  "count": 894,
   "festivals": [
     {
       "id": "3481597",
@@ -13920,6 +13920,22 @@
       "image": "https://tong.visitkorea.or.kr/cms/resource/57/4180757_image2_1.jpg",
       "thumb": "https://tong.visitkorea.or.kr/cms/resource/57/4180757_image3_1.jpg",
       "tel": "02-6010-9536",
+      "link": null,
+      "source": "tourapi"
+    },
+    {
+      "id": "4258191",
+      "title": "영주로와 시간여행 페스타",
+      "sido": "경북",
+      "sigungu": "영주시",
+      "addr": "경상북도 영주시 영주로215번길 5-3 (영주동) 빨강인형극장 영주로 분수대 일원 및 자율상권구역",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-20",
+      "lat": 36.8261870668,
+      "lng": 128.6229178238,
+      "image": "https://tong.visitkorea.or.kr/cms/resource/43/4266943_image2_1.png",
+      "thumb": "https://tong.visitkorea.or.kr/cms/resource/43/4266943_image3_1.png",
+      "tel": "054-631-299902-2135-8505",
       "link": null,
       "source": "tourapi"
     },
