@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T16:23:15.236Z",
+  "updatedAt": "2026-12-16T10:03:30.368Z",
   "source": "TourAPI (한국관광공사) / data.go.kr + 수동 보강",
   "count": 894,
   "festivals": [
@@ -445,8 +445,8 @@
       "endDate": "2026-12-26",
       "lat": 37.7832839326,
       "lng": 126.6946859929,
-      "image": "https://tong.visitkorea.or.kr/cms/resource/04/4185404_image2_1.jpg",
-      "thumb": "https://tong.visitkorea.or.kr/cms/resource/04/4185404_image3_1.jpg",
+      "image": "https://tong.visitkorea.or.kr/cms/resource/10/4272610_image2_1.jpg",
+      "thumb": "https://tong.visitkorea.or.kr/cms/resource/10/4272610_image3_1.jpg",
       "tel": "031-870-9110",
       "link": null,
       "source": "tourapi"
@@ -13828,6 +13828,22 @@
       "source": "tourapi"
     },
     {
+      "id": "4271041",
+      "title": "ACC 윈터 페스타",
+      "sido": "광주",
+      "sigungu": "동구",
+      "addr": "전남광주통합특별시 동구 문화전당로 38 (광산동) 국립아시아문화전당 아시아 문화광장",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-27",
+      "lat": 35.1470573042,
+      "lng": 126.920031435,
+      "image": "https://tong.visitkorea.or.kr/cms/resource/52/4271052_image2_1.png",
+      "thumb": "https://tong.visitkorea.or.kr/cms/resource/52/4271052_image3_1.png",
+      "tel": "1899-5566",
+      "link": null,
+      "source": "tourapi"
+    },
+    {
       "id": "3434800",
       "title": "온천천 빛축제",
       "sido": "부산",
@@ -13872,22 +13888,6 @@
       "image": "https://tong.visitkorea.or.kr/cms/resource/51/4159151_image2_1.jpg",
       "thumb": "https://tong.visitkorea.or.kr/cms/resource/51/4159151_image3_1.jpg",
       "tel": "061-320-2247",
-      "link": null,
-      "source": "tourapi"
-    },
-    {
-      "id": "4181749",
-      "title": "횡성 트윙클 크리스마스가든 축제",
-      "sido": "강원",
-      "sigungu": "횡성군",
-      "addr": "강원특별자치도 횡성군 횡성읍 문예로 75 횡성문화체육공원 일원 (부대행사장: 횡성 3·1공원)",
-      "startDate": "2026-12-18",
-      "endDate": "2026-12-27",
-      "lat": 37.4886360325,
-      "lng": 127.9752016946,
-      "image": "https://tong.visitkorea.or.kr/cms/resource/50/4181750_image2_1.jpg",
-      "thumb": "https://tong.visitkorea.or.kr/cms/resource/50/4181750_image3_1.jpg",
-      "tel": "033-808-8007033-808-8009",
       "link": null,
       "source": "tourapi"
     },
