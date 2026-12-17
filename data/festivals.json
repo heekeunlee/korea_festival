@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-16T10:03:30.368Z",
+  "updatedAt": "2026-12-17T02:59:13.276Z",
   "source": "TourAPI (한국관광공사) / data.go.kr + 수동 보강",
-  "count": 894,
+  "count": 895,
   "festivals": [
     {
       "id": "3481597",
@@ -13904,6 +13904,22 @@
       "image": "https://tong.visitkorea.or.kr/cms/resource/34/4188834_image2_1.jpg",
       "thumb": "https://tong.visitkorea.or.kr/cms/resource/34/4188834_image3_1.jpg",
       "tel": "010-9265-3796",
+      "link": null,
+      "source": "tourapi"
+    },
+    {
+      "id": "4275371",
+      "title": "K-MASK ON : 시크릿 랑데뷰 in 전주",
+      "sido": "전북",
+      "sigungu": "전주시",
+      "addr": "전북특별자치도 전주시 완산구 전라감영4길 13-7 (중앙동2가)",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-19",
+      "lat": 35.8162691903,
+      "lng": 127.1443253776,
+      "image": "https://tong.visitkorea.or.kr/cms/resource/73/4275373_image2_1.jpg",
+      "thumb": "https://tong.visitkorea.or.kr/cms/resource/73/4275373_image3_1.jpg",
+      "tel": "070-4571-7287",
       "link": null,
       "source": "tourapi"
     },
