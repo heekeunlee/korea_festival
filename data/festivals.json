@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-27T02:13:48.834Z",
+  "updatedAt": "2026-12-29T04:32:19.940Z",
   "source": "TourAPI (한국관광공사) / data.go.kr + 수동 보강",
-  "count": 900,
+  "count": 897,
   "festivals": [
     {
       "id": "3481597",
@@ -7236,22 +7236,6 @@
       "source": "tourapi"
     },
     {
-      "id": "2614762",
-      "title": "거제맥주축제",
-      "sido": "경남",
-      "sigungu": "거제시",
-      "addr": "경상남도 거제시 장승로 138 (장승포동)",
-      "startDate": "2026-09-11",
-      "endDate": "2026-09-12",
-      "lat": 34.8663308815,
-      "lng": 128.7245993248,
-      "image": "https://tong.visitkorea.or.kr/cms/resource/11/4097611_image2_1.jpg",
-      "thumb": "https://tong.visitkorea.or.kr/cms/resource/11/4097611_image3_1.jpg",
-      "tel": "055-639-8193",
-      "link": null,
-      "source": "tourapi"
-    },
-    {
       "id": "2755115",
       "title": "고양 푸드앤비어페스티벌",
       "sido": "경기",
@@ -14064,38 +14048,6 @@
       "image": "https://tong.visitkorea.or.kr/cms/resource/34/4278334_image2_1.jpg",
       "thumb": "https://tong.visitkorea.or.kr/cms/resource/34/4278334_image3_1.jpg",
       "tel": "061-659-4743",
-      "link": null,
-      "source": "tourapi"
-    },
-    {
-      "id": "2642299",
-      "title": "전주제야축제",
-      "sido": "전북",
-      "sigungu": "전주시",
-      "addr": "전북특별자치도 전주시 완산구 노송광장로 10 (서노송동) 전주시청 앞 노송광장",
-      "startDate": "2026-12-31",
-      "endDate": "2027-01-01",
-      "lat": 35.8240945439,
-      "lng": 127.1480436894,
-      "image": "https://tong.visitkorea.or.kr/cms/resource/16/4257416_image2_1.jpg",
-      "thumb": "https://tong.visitkorea.or.kr/cms/resource/16/4257416_image3_1.jpg",
-      "tel": "063-281-2682",
-      "link": null,
-      "source": "tourapi"
-    },
-    {
-      "id": "674023",
-      "title": "정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제",
-      "sido": "강원",
-      "sigungu": "강릉시",
-      "addr": "강원특별자치도 강릉시 경포로 515 (안현동) 주문진 도깨비 방파제, 경포해변, 정동진 모래시계공원",
-      "startDate": "2026-12-31",
-      "endDate": "2027-01-01",
-      "lat": 37.8052239456,
-      "lng": 128.9067457491,
-      "image": "https://tong.visitkorea.or.kr/cms/resource/77/4175077_image2_1.jpg",
-      "thumb": "https://tong.visitkorea.or.kr/cms/resource/77/4175077_image3_1.jpg",
-      "tel": "033-640-5130",
       "link": null,
       "source": "tourapi"
     },
