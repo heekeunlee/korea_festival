@@ -1,7 +1,7 @@
 {
-  "updatedAt": "2026-12-29T04:32:19.940Z",
+  "updatedAt": "2026-12-30T03:14:18.804Z",
   "source": "TourAPI (한국관광공사) / data.go.kr + 수동 보강",
-  "count": 897,
+  "count": 898,
   "festivals": [
     {
       "id": "3481597",
@@ -14052,6 +14052,38 @@
       "source": "tourapi"
     },
     {
+      "id": "2642299",
+      "title": "전주제야축제",
+      "sido": "전북",
+      "sigungu": "전주시",
+      "addr": "전북특별자치도 전주시 완산구 노송광장로 10 (서노송동) 전주시청 앞 노송광장",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-01",
+      "lat": 35.8240945439,
+      "lng": 127.1480436894,
+      "image": "https://tong.visitkorea.or.kr/cms/resource/16/4257416_image2_1.jpg",
+      "thumb": "https://tong.visitkorea.or.kr/cms/resource/16/4257416_image3_1.jpg",
+      "tel": "063-281-2682",
+      "link": null,
+      "source": "tourapi"
+    },
+    {
+      "id": "674023",
+      "title": "정미년 해맞이 행사 with 주문진 도깨비 불꽃 축제",
+      "sido": "강원",
+      "sigungu": "강릉시",
+      "addr": "강원특별자치도 강릉시 경포로 515 (안현동) 주문진 도깨비 방파제, 경포해변, 정동진 모래시계공원",
+      "startDate": "2026-12-31",
+      "endDate": "2027-01-01",
+      "lat": 37.8052239456,
+      "lng": 128.9067457491,
+      "image": "https://tong.visitkorea.or.kr/cms/resource/77/4175077_image2_1.jpg",
+      "thumb": "https://tong.visitkorea.or.kr/cms/resource/77/4175077_image3_1.jpg",
+      "tel": "033-640-5130",
+      "link": null,
+      "source": "tourapi"
+    },
+    {
       "id": "2702333",
       "title": "카운트다운 부산",
       "sido": "부산",
@@ -14112,22 +14144,6 @@
       "image": "https://tong.visitkorea.or.kr/cms/resource/47/4254347_image2_1.jpg",
       "thumb": "https://tong.visitkorea.or.kr/cms/resource/47/4254347_image3_1.jpg",
       "tel": "02-450-7596",
-      "link": null,
-      "source": "tourapi"
-    },
-    {
-      "id": "3444186",
-      "title": "스마일 완도 희망 해맞이 행사",
-      "sido": "전남",
-      "sigungu": "완도군",
-      "addr": "전남광주통합특별시 완도군 신지면 명사십리길 85-207 완토리니",
-      "startDate": "2027-01-01",
-      "endDate": "2027-01-01",
-      "lat": 34.3279370883,
-      "lng": 126.8154014375,
-      "image": "https://tong.visitkorea.or.kr/cms/resource/37/4289537_image2_1.jpeg",
-      "thumb": "https://tong.visitkorea.or.kr/cms/resource/37/4289537_image3_1.jpeg",
-      "tel": "061-550-5433",
       "link": null,
       "source": "tourapi"
     },
